@@ -43,7 +43,7 @@
     "@vitest/coverage-v8": "^4.1.10",
     "@vitest/eslint-plugin": "^1.6.23",
     "@vue/test-utils": "^2.4.11",
-    "cypress": "^15.18.1",
+    "cypress": "^15.21.2",
     "eslint": "^10.8.0",
     "eslint-plugin-compat": "^7.0.2",
     "eslint-plugin-cypress": "^6.4.3",
