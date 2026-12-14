@@ -1,8 +1,8 @@
 name: oop-web build
 on:
   push:
-    branches:
-      - "*"
+    paths:
+      - "oop/**"
   workflow_dispatch:
     inputs:
       force-image-build:

@@ -1,8 +1,8 @@
 name: aop-web build
 on:
   push:
-    branches:
-      - "*"
+    paths:
+      - "aop/**"
   workflow_dispatch:
     inputs:
       force-image-build:
