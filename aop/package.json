@@ -55,7 +55,7 @@
     "@vitest/eslint-plugin": "^1.6.27",
     "@vue/compiler-sfc": "^3.1.0",
     "@vue/test-utils": "^2.0.0-rc.21",
-    "cypress": "^15.20.1",
+    "cypress": "^15.21.2",
     "eslint": "^10.9.0",
     "eslint-plugin-compat": "^7.0.2",
     "eslint-plugin-cypress": "^7.0.0",
