@@ -31,7 +31,7 @@
     "ajv": "^6.10.0",
     "axios": "^1.6.2",
     "common-lib-vue": "^3.1.1-alpha.7",
-    "date-fns": "^2.16.1",
+    "date-fns": "^2.30.0",
     "idle-js": "^1.2.0",
     "jsonwebtoken": "^8.5.1",
     "maska": "^1.5.0",
