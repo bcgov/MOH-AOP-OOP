@@ -1,5 +1,9 @@
 import axios from "axios";
-import moment from "moment-timezone";
+import { format as formatDateFns } from "date-fns";
+
+const getBCTimestamp = () => {
+  return formatDateFns(new Date(), "yyyy-MM-dd HH:mm:ss zzz");
+};
 
 export const log = (logItem, uuid, refNumber) => {
   const baseUrl = "/aop/api/logging";
@@ -7,7 +11,7 @@ export const log = (logItem, uuid, refNumber) => {
   const headers = {
     "Content-Type": "application/json",
     logsource: window.location.hostname,
-    timestamp: moment().tz("America/Vancouver").format(),
+    timestamp: getBCTimestamp(),
     program: "aop",
     severity: refNumber ? "info" : "error",
     referenceNumber: refNumber,
